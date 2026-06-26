@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabricio Carvalho | Portfólio</title>
+
+  <!-- fontes do google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- folha de estilos externa -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- cabecalho de navegacao fixo no topo -->
+  <nav id="cabecalho-nav" role="navigation" aria-label="Menu principal">
+    <div id="nav-container">
+
+      <a href="#sobre" id="logo-nav">fabricio.dev</a>
+
+      <!-- links de navegacao por ancora -->
+      <ul id="menu-nav">
+        <li><a href="#sobre"     class="menu-item">Sobre mim</a></li>
+        <li><a href="#formacao"  class="menu-item">Formação</a></li>
+        <li><a href="#portfolio" class="menu-item">Portfólio</a></li>
+        <li><a href="#contato"   class="menu-item">Contato</a></li>
+      </ul>
+
+      <div style="display:flex;align-items:center;gap:1rem;">
+        <!-- botao para alternar entre tema claro e escuro -->
+        <button id="btn-tema" aria-label="Alternar tema">☀ claro</button>
+
+        <!-- botao de menu para dispositivos moveis -->
+        <button id="menu-mobile-btn" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ==============================
+       SECAO 1 — SOBRE MIM
+  ============================== -->
+  <section class="secao" id="sobre">
+
+    <p id="apresentacao-pre">// olá, eu sou</p>
+    <h1 id="apresentacao-nome">Fabricio Carvalho<em>.</em></h1>
+    <p id="apresentacao-cargo">Estudante de Engenharia de Software · Dev em formação</p>
+
+    <div class="linha-destaque" aria-hidden="true"></div>
+
+    <p id="apresentacao-bio">
+      Sou apaixonado por tecnologia e por entender como as coisas funcionam.
+      Gosto de ler e escutar música, e recentemente comecei a praticar corrida —
+      já fiz minha primeira de 5km e estou muito feliz com isso!
+      Hoje concilio minha graduação em Engenharia de Software com o trabalho no setor de COMEX.
+      Meu objetivo é atuar com desenvolvimento back-end, de preferência com Java.
+    </p>
+
+    <div id="lista-hobbies" aria-label="Hobbies e interesses">
+      <span class="hobbie-item">📚 livros de ficção e filosofia</span>
+      <span class="hobbie-item">🎮 games</span>
+      <span class="hobbie-item">🌍 viagens</span>
+      <span class="hobbie-item">🎵 músicas</span>
+      <span class="hobbie-item">🏃 corridas</span>
+    </div>
+
+  </section>
+
+  <!-- ==============================
+       SECAO 2 — FORMACAO
+  ============================== -->
+  <section class="secao" id="formacao">
+
+    <p class="secao-rotulo">// formação</p>
+    <h2 class="secao-titulo">De onde vim<br>e para onde vou.</h2>
+
+    <div class="grade-formacao">
+
+      <!-- graduacao atual -->
+      <div class="card-formacao">
+        <p class="card-categoria">🎓 Graduação</p>
+        <h3>Engenharia de Software</h3>
+        <p class="instituicao">UNINTER — Centro Universitário Internacional</p>
+        <p class="periodo">2025 – em andamento</p>
+      </div>
+
+      <!-- cargo atual -->
+      <div class="card-formacao">
+        <p class="card-categoria">💼 Trabalho Atual</p>
+        <h3>Auxiliar de Importação (COMEX)</h3>
+        <p class="instituicao">Setor de Comércio Exterior</p>
+        <p class="periodo">Março de 2025 – em andamento</p>
+      </div>
+
+      <!-- jovem aprendiz -->
+      <div class="card-formacao">
+        <p class="card-categoria">📋 Jovem Aprendiz</p>
+        <h3>Aprendiz de Importação (COMEX)</h3>
+        <p class="instituicao">Programa Jovem Aprendiz</p>
+        <p class="periodo">Janeiro de 2024 – Março de 2025</p>
+      </div>
+
+      <!-- cursos livres -->
+      <div class="card-formacao">
+        <p class="card-categoria">📜 Cursos Livres — CIEE</p>
+
+        <div class="curso-item">
+          <h3>LIBRAS — Língua Brasileira de Sinais (Básico I)</h3>
+          <p class="periodo">01/12/2023 – 08/12/2023</p>
+        </div>
+
+        <div class="curso-item">
+          <h3>Excel Avançado</h3>
+          <p class="periodo">15/12/2023</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==============================
+       SECAO 3 — PORTFOLIO
+  ============================== -->
+  <section class="secao" id="portfolio">
+
+    <p class="secao-rotulo">// portfólio</p>
+    <h2 class="secao-titulo">Projetos que<br>desenvolvi.</h2>
+
+    <div class="grade-projetos">
+
+      <!-- projeto dashboard comex -->
+      <article class="card-projeto">
+        <div class="projeto-icone">📊</div>
+        <h3>Dashboard de KPIs — COMEX</h3>
+        <p>
+          Painel em Power BI que desenvolvi no trabalho para acompanhar
+          os indicadores da área de importação, com dados atualizados via Excel.
+        </p>
+        <div class="tecnologias">
+          <span class="tecnologia-item">Power BI</span>
+          <span class="tecnologia-item">Excel</span>
+          <span class="tecnologia-item">DAX</span>
+        </div>
+      </article>
+
+      <!-- projeto maratona java -->
+      <article class="card-projeto">
+        <div class="projeto-icone">☕</div>
+        <h3>Maratona Java — Exercícios</h3>
+        <p>
+          Repositório com os exercícios que resolvi durante a Maratona Java do DevDojo Brasil,
+          passando por tipos primitivos, loops, POO e estruturas de dados.
+        </p>
+        <div class="tecnologias">
+          <span class="tecnologia-item">Java</span>
+          <span class="tecnologia-item">Git</span>
+        </div>
+        <a class="projeto-link" href="https://github.com/FabricioCodetm/estudos-java" target="_blank" rel="noopener">
+          Ver no GitHub →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ==============================
+       SECAO 4 — CONTATO
+  ============================== -->
+  <section class="secao" id="contato">
+
+    <p class="secao-rotulo">// contato</p>
+    <h2 class="secao-titulo">Vamos<br>conversar.</h2>
+
+    <div id="contato-info">
+      <p>
+        Estou aberto a oportunidades de estágio em desenvolvimento back-end,
+        parcerias em projetos e troca de conhecimento. Me encontre por aqui:
+      </p>
+
+      <div id="contato-lista">
+
+        <a class="contato-item" href="https://github.com/FabricioCodetm" target="_blank" rel="noopener" aria-label="GitHub">
+          <span class="contato-icone">⌥</span>
+          github.com/FabricioCodetm
+        </a>
+
+        <a class="contato-item" href="https://linkedin.com/in/fabricio-carvalho-4195a7270" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <span class="contato-icone">in</span>
+          in/fabricio-carvalho-4195a7270
+        </a>
+
+        <a class="contato-item" href="mailto:carvalhohfabricio@gmail.com" aria-label="E-mail">
+          <span class="contato-icone">@</span>
+          carvalhohfabricio@gmail.com
+        </a>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- rodape -->
+  <footer>
+    <p>Feito por <span>Fabricio Carvalho</span> — 2026</p>
+  </footer>
+
+  <!-- arquivo javascript externo -->
+  <script src="scripts.js"></script>
+
+</body>
+</html>
